@@ -1,0 +1,6 @@
+mongodb+srv://<db_username>:<db_password>@quizapp.0bshciq.mongodb.net/?retryWrites=true&w=majority&appName=quizapp
+
+
+studyhub5355_db_user
+
+w0ZZRikuTaq7ukns
